@@ -1,0 +1,1 @@
+Student Portal Demo This project is a simple student portal designed to help students and teachers manage academic information easily.
